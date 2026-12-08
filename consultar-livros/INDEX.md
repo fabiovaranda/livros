@@ -3,7 +3,6 @@
 Uma linha por livro. Formato: `ficheiro | título | autor | tags | uma frase`
 
 <!-- exemplo:
-resumos/autor-titulo.md | Título | Autor | investimento, risco | Ideia central numa frase.
 -->
 
 resumos/melville-moby-dick.md | Moby Dick | Herman Melville | obsessão, liderança, risco, vingança, custos-irrecuperáveis, perseguir-perdas | Obsessão de vingança desvia missão e destrói equipa; ficção, leitura interpretativa.
