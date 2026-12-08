@@ -1,0 +1,8 @@
+# Livros originais e artefactos gerados: nunca versionar
+*.epub
+*.pdf
+*.mobi
+*.kepub
+*.zip
+*.skill
+.DS_Store
